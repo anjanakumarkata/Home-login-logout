@@ -1,0 +1,6 @@
+fastAPI 
+uvicorn 
+pyjwt
+pwdlib
+pydantic
+python-dotenv 
